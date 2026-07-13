@@ -1,0 +1,7 @@
+streamlit 
+langchain 
+langgraph 
+ollama 
+sentence-transformers 
+chromadb 
+python-dotenv 
